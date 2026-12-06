@@ -1,18 +1,18 @@
 metric,value
-reporting_period,2026-11-28 to 2026-12-05
+reporting_period,2026-11-29 to 2026-12-06
 total_monitored_queries,5
-total_pr_style_results,25
+total_pr_style_results,27
 total_top10_slots,39
-pr_visibility_share_percent,64.1
+pr_visibility_share_percent,69.2
 query_coverage_count,5
 query_coverage_percent,100.0
-average_pr_rank,4.96
+average_pr_rank,4.3
 best_pr_rank,1
 worst_pr_rank,9
-pr_rank_improvements,49
-pr_rank_drops,39
-newly_visible_pr_results,9
-pr_results_disappeared,72
+pr_rank_improvements,41
+pr_rank_drops,44
+newly_visible_pr_results,12
+pr_results_disappeared,66
 risky_top10_results,2
 overall_visibility_status,declining
 recommended_action_1,Strengthen PR URLs that are already visible.
